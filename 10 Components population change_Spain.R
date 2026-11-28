@@ -139,4 +139,35 @@ Spain_natural_growth_chart <- INE_vital_stats_chart_flag |>
 ggsave("demography_plots/03_Spain_natural_growth_1993_2025.png", width = 6.38, height = 5.80)
 
 
+# Include data labels in bar plots
+nudge <- 16000
 
+INE_vital_stats_chart_flag <- INE_vital_stats_1993_2025 %>% 
+  select(date_fmtd, ,births,deaths, natural_growth) %>% 
+  mutate(direction = ifelse(natural_growth <0, "negative", "positive"),  # Colour for negative and positive values
+         label_y = if_else(natural_growth < 0, natural_growth - nudge,natural_growth + nudge)) # Label for POSITIVE AND NEGATIVE VALUES
+
+Natural_growth_chart_labels <- INE_vital_stats_chart_flag |> 
+  ggplot() +
+  # Each line come from a different column - using individual geom_line() for each of them
+  geom_col(aes(x=date_fmtd, y = natural_growth,fill =direction),show.legend = FALSE) +
+  scale_x_date(date_labels="%Y",date_breaks  ="1 year") +
+  # Add labels using your pre-calculated label_y column at the end of each bar chart
+  geom_text(
+    aes(x = date_fmtd, y = label_y, label = comma(natural_growth)),size = 2.5,angle = 90 ) +  
+  labs(title = "Spain Births Deaths and Natural Growth - 1993-2025 period",
+       subtitle = "Source: INE Spanish Office for National Statistics",
+       x = "Date", 
+       y = "Natural growth",
+       caption = "Source: INE Spanish Office for National Statistics.Vital Statistcs ")  +
+  theme_classic() +
+  theme(
+    panel.grid.minor   = element_blank(),
+    panel.grid.major.y = element_line( size=.1, color="black"),
+    axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1),
+    legend.position = "bottom") +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05)), 
+                     labels = comma,
+                     limits = c(-180000, 150000))
+
+ggsave("demography_plots/04_Spain_natural_growth_1993_2025_labels_nudge.png", width = 6.38, height = 5.80)
