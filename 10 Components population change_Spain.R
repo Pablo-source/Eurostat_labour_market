@@ -216,3 +216,43 @@ plot_2014_2025 <- INE_vital_stats_chart_flag_2014 |>
 
 ggsave("demography_plots/05_Spain_natural_growth_2014_2024_labels_nudge.png", width = 6.38, height = 5.80)
 
+# 2.3 Vital statistics - 
+
+INE_vital_stats_chart_flag_2014_2025 <- INE_vital_stats_1993_2025 |> filter(date_fmtd >= '2014-01-01')
+
+nudge <- 16000
+
+INE_vital_stats_chart_flag <- INE_vital_stats_chart_flag_2014_2025 %>% 
+  select(date_fmtd, ,births,deaths, natural_growth) %>% 
+  mutate(direction = ifelse(natural_growth <0, 
+                            "negative", "positive"),  # Color for negative and positive values
+         label_y = if_else(natural_growth < 0, 
+                           natural_growth - nudge,natural_growth + nudge)) # Label for POSITIVE AND NEGATIVE VALUES
+
+names(INE_vital_stats_chart_flag)
+
+INE_vital_stats_chart <- INE_vital_stats_chart_flag |> 
+  ggplot() +
+  # Each line come from a different column - using individual geom_line() for each of them
+  geom_col(aes(x=date_fmtd, y = natural_growth,fill =direction),
+           show.legend = FALSE) +
+  geom_line(aes(x=date_fmtd,y = births, color = "Series A"), linewidth = 1) +
+  geom_line(aes(x=date_fmtd,y = deaths, color = "Series B"), linewidth = 1) +
+  scale_x_date(date_labels="%Y",date_breaks  ="1 year") +
+  labs(title = "Spain yearly births deaths and natural growth - 2014-2025 period",
+       subtitle = "From 2014 onwards natural growth turns negative, more deaths than births",
+       x = "Date", 
+       y = "Population",
+       caption = "Source: INE Spanish Office for National Statistics.Vital Statistcs ")  +
+  theme_classic() +
+  theme(
+    panel.grid.minor   = element_blank(),
+    panel.grid.major.y = element_line( size=.1, color="black"),
+    axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1),
+    legend.position = "bottom"
+  ) +
+  scale_fill_manual(breaks = c("negative", "positive"),values = c("coral","cornflowerblue")) +
+  scale_color_manual(breaks = c("negative","positive"),values = c("coral","cornflowerblue")) +
+  scale_color_discrete(labels = c("Births", "Deaths")) 
+
+ggsave("demography_plots/06_Spain_births_deaths_natural_growth_2014_2025.png", width = 6.38, height = 5.80)
