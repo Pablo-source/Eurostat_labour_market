@@ -119,8 +119,8 @@ Spain_natural_growth_chart <- INE_vital_stats_chart_flag |>
   ggplot() +
   # Each line come from a different column - using individual geom_line() for each of them
   geom_col(aes(x=date_fmtd, y = natural_growth,fill =direction),show.legend = FALSE) +
-  scale_x_date(date_labels="%Y",date_breaks  ="4 year") +
-  labs(title = "Spain Natural Growth - 1993-2025 period",
+  scale_x_date(date_labels="%Y",date_breaks  ="1 year") +
+  labs(title = "Spain Natural Growth (births - deaths) - 1993-2025 period",
        subtitle = "Source: INE Spanish Office for National Statistics",
        x = "Date", 
        y = "Natural growth",
@@ -136,7 +136,7 @@ Spain_natural_growth_chart <- INE_vital_stats_chart_flag |>
                      labels = comma,
                      limits = c(-180000, 150000))
 
-ggsave("plots/03_Spain_natural_growth_1993_2025.png", width = 6.38, height = 5.80)
+ggsave("demography_plots/03_Spain_natural_growth_1993_2025.png", width = 6.38, height = 5.80)
 
 
 
