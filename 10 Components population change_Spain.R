@@ -96,7 +96,7 @@ INE_vital_stats_chart <- INE_vital_stats_chart_flag |>
            show.legend = FALSE) +
   geom_line(aes(x=date_fmtd,y = births, color = "Series A"), linewidth = 1) +
   geom_line(aes(x=date_fmtd,y = deaths, color = "Series B"), linewidth = 1) +
-  scale_x_date(date_labels="%Y",date_breaks  ="4 year") +
+  scale_x_date(date_labels="%Y",date_breaks  ="1 year") +
   labs(title = "Spain yearly births deaths and natural growth - 1993-2025 period",
        subtitle = "Source: INE Spanish Office for National Statistics",
        x = "Date", 
