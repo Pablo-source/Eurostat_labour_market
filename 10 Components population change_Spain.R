@@ -72,15 +72,48 @@ names(INE_vital_stats_1993_2025)
 str(INE_vital_stats_1993_2025)
 
 # 2.2 Vital Statistics plot
-
 min(INE_vital_stats_1993_2025$natural_growth)
 # [1] -152461
 max(INE_vital_stats_1993_2025$births)
 # [1] 519779
 
 # 2.2.1 Include flag for negative values
+nudge <- 16000
 
+INE_vital_stats_chart_flag <- INE_vital_stats_1993_2025 %>% 
+  select(date_fmtd, ,births,deaths, natural_growth) %>% 
+  mutate(direction = ifelse(natural_growth <0, 
+                            "negative", "positive"),  # Color for negative and positive values
+         label_y = if_else(natural_growth < 0, 
+                           natural_growth - nudge,natural_growth + nudge)) # Label for POSITIVE AND NEGATIVE VALUES
 
+names(INE_vital_stats_chart_flag)
+
+INE_vital_stats_chart <- INE_vital_stats_chart_flag |> 
+  ggplot() +
+  # Each line come from a different column - using individual geom_line() for each of them
+  geom_col(aes(x=date_fmtd, y = natural_growth,fill =direction),
+           show.legend = FALSE) +
+  geom_line(aes(x=date_fmtd,y = births, color = "Series A"), linewidth = 1) +
+  geom_line(aes(x=date_fmtd,y = deaths, color = "Series B"), linewidth = 1) +
+  scale_x_date(date_labels="%Y",date_breaks  ="4 year") +
+  labs(title = "Spain yearly births deaths and natural growth - 1993-2025 period",
+       subtitle = "Source: INE Spanish Office for National Statistics",
+       x = "Date", 
+       y = "Population",
+       caption = "Source: INE Spanish Office for National Statistics.Vital Statistcs ")  +
+  theme_classic() +
+  theme(
+    panel.grid.minor   = element_blank(),
+    panel.grid.major.y = element_line( size=.1, color="black"),
+    axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1),
+    legend.position = "bottom"
+  ) +
+  scale_fill_manual(breaks = c("negative", "positive"),values = c("coral","cornflowerblue")) +
+  scale_color_manual(breaks = c("negative","positive"),values = c("coral","cornflowerblue")) +
+  scale_color_discrete(labels = c("Births", "Deaths")) 
+
+ggsave("demography_plots/02_Spain_births_deaths_natural_growth_1993_2025.png", width = 6.38, height = 5.80)
 
 
 
