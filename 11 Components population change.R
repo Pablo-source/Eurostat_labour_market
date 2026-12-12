@@ -60,10 +60,38 @@ names(Natural_increse_data_1993_2024)
 names(Population_data_1993_2024)
 
 # using left_join() from {dplyr} to join all datasets.
-comp_pop_change <- left_join( x = Natural_increse_data_1993_2024, 
+comp_pop_change_joined_data <- left_join( x = Natural_increse_data_1993_2024, 
                               y = Population_data_1993_2024,
                               by = "date_fmtd")
 
+comp_pop_change_data <- comp_pop_change_joined_data %>% mutate(
+  population_change = population - lag(population)
+    ) %>% select(date_fmtd,natural_growth,population_change)
+
+# 3. The demographic balancing equation
+# The demographic balancing equation calculates population change from births, deaths, and migration:
+# \(P(t_{2})=P(t_{1})+B-D+(I-E)\)
+
+# The demographic balancing equation calculates population change from births, deaths, and migration:
+#   \(P(t_{2})=P(t_{1})+B-D+(I-E)\)
+# or written as total change (\(\Delta P\)):
+#  \(\Delta P=(B-D)+(I-E)\)
+# Delta P = (B-D)+(I-E) > Population change = Natural increase + Net migration 
+# Net migration = Population change - Natural increase
+
+comp_pop_change_components <- comp_pop_change_data %>% 
+  select(date = date_fmtd, 
+         population_change,
+         natural_increase = natural_growth, 
+         ) %>% 
+  mutate(net_migration = population_change - natural_increase)
+
+# 4. Initial plots
+
+# 4.1 Total population change
+
+# 4.2 Stacked bar plot components of population change
+# ( Total population change = Natural increase + Net migration)
 
 
 
