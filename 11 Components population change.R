@@ -39,3 +39,21 @@ max_natural_increase_date <- max(Spain_natural_increase_1993_2024$date_fmtd)
 head(INE_population_figures_1971_2025)
 str(INE_population_figures_1971_2025)
 
+# 1.3 Subset data for common dates in both data sets (1993-2024)
+Natural_increse_data_1993_2024<- Spain_natural_increase_1993_2024  %>% 
+  filter(date_fmtd >= "1993-01-01") %>% arrange(date_fmtd)
+
+min(Natural_increse_data_1993_2024$date_fmtd)
+max(Natural_increse_data_1993_2024$date_fmtd)
+
+
+tail(Natural_increse_data_1993_2024)
+
+Population_data_1993_2024 <-  Spain_population_1971_2025 %>% 
+  filter(date_fmtd >= "1993-01-01" & date_fmtd <= "2024-01-01") %>% 
+  arrange(date_fmtd)
+
+tail(Population_data_1993_2024)
+
+min(Population_data_1993_2024$date_fmtd)
+max(Population_data_1993_2024$date_fmtd)
