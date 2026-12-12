@@ -46,7 +46,6 @@ Natural_increse_data_1993_2024<- Spain_natural_increase_1993_2024  %>%
 min(Natural_increse_data_1993_2024$date_fmtd)
 max(Natural_increse_data_1993_2024$date_fmtd)
 
-
 tail(Natural_increse_data_1993_2024)
 
 Population_data_1993_2024 <-  Spain_population_1971_2025 %>% 
@@ -55,5 +54,12 @@ Population_data_1993_2024 <-  Spain_population_1971_2025 %>%
 
 tail(Population_data_1993_2024)
 
-min(Population_data_1993_2024$date_fmtd)
-max(Population_data_1993_2024$date_fmtd)
+
+# 2. Merge both filtered files into a single file
+names(Natural_increse_data_1993_2024)
+names(Population_data_1993_2024)
+
+
+
+
+
