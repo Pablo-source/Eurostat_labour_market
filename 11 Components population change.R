@@ -59,6 +59,10 @@ tail(Population_data_1993_2024)
 names(Natural_increse_data_1993_2024)
 names(Population_data_1993_2024)
 
+# using left_join() from {dplyr} to join all datasets.
+comp_pop_change <- left_join( x = Natural_increse_data_1993_2024, 
+                              y = Population_data_1993_2024,
+                              by = "date_fmtd")
 
 
 
