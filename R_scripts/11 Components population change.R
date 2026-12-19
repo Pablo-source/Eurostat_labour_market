@@ -102,7 +102,7 @@ options(scipen=999)
 # 4.1 Total population change
 spain_total_population_change <- comp_pop_change_components %>% 
   ggplot(aes(x= date, y = population_change)) +
-  geom_bar(stat = "identity", fill = my_colours[2]) +
+  geom_bar(stat = "identity", fill = my_colours[4]) +
   labs(title = "Total population change in Spain. 2005-2025 period",
        substile = "Source: INE Spanish Office for National Statistics") +
   scale_x_date(date_labels="%Y",date_breaks  ="2 year",
@@ -144,10 +144,15 @@ nationality_stacked_plot <- ggplot(comp_pop_change_stacked,
   theme(    panel.grid.major.x = element_blank(), 
             panel.grid.minor.x = element_blank()) +
   scale_x_date(date_labels = "%Y", date_breaks = "2 year",
-               limits = as.Date(c("1993-01-01", "2025-01-01")))
+               limits = as.Date(c("1993-01-01", "2025-01-01"))) +
+  scale_y_continuous(labels = scales::label_comma()) 
 
 nationality_stacked_plot
 
 ggsave("demography_plots/08_population_change_components_1993_2025.png", width = 6.38, height = 5.80)
 
+# 5. Finally display both charts on the same image 
+library(patchwork)
 
+# 5.1 Combine previous charts stack top-to-bottom
+combined_plot <- nationality_stacked_plot / second_plot
