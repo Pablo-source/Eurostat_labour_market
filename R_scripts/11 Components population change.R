@@ -7,7 +7,7 @@ installed.packages()
 if(!"pacman" %in% installed.packages()) install.packages("pacman")
 
 # Replacing library() function by p_load() from pacman
-pacman::p_load(readxl, here, dplyr, janitor, lubridate, ggplot2, scales, stats)
+pacman::p_load(readxl, here, dplyr, janitor, lubridate, ggplot2, scales, stats,paletteer)
 
 
 # 1. Read input files
@@ -87,6 +87,29 @@ comp_pop_change_components <- comp_pop_change_data %>%
   mutate(net_migration = population_change - natural_increase)
 
 # 4. Initial plots
+# Using {paletter} package
+# I choose the FridaKahlo palette for these plots below
+my_colours <- paletteer::paletteer_d("lisa::FridaKahlo")
+
+
+# <colors>
+#121510FF #6D8325FF #D6CFB7FF #E5AD4FFF #BD5630FF 
+
+str(comp_pop_change_components)
+
+options(scipen=999)
+
+forign_population_plot <- Spain_population_nationality_fmt %>% 
+  ggplot(aes(x= date, y = foreign_population)) +
+  geom_bar(stat = "identity", fill = "cornflowerblue") +
+  labs(title = "Foreign population in Spain. 2005-2025 period",
+       substile = "Source: INE Spanish Office for National Statistics") +
+  theme_light() +
+  theme(axis.text.x = element_text(angle = + 90, hjust = 0.5, vjust = 0.5)) +
+  geom_text(aes(label = foreign_population),size = 1.8,position = position_dodge(width = 0.2),vjust = -0.30,hjust = 0.50) +
+  coord_cartesian( ylim=c(0,7500000), expand = FALSE )
+
+forign_population_plot
 
 # 4.1 Total population change
 
