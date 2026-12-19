@@ -36,8 +36,8 @@ read.csv("data_demography/INE vital stats figures 1993 2025.csv",
 min_natural_increase_date <- min(Spain_natural_increase_1993_2024$date_fmtd)
 max_natural_increase_date <- max(Spain_natural_increase_1993_2024$date_fmtd)
 
-head(INE_population_figures_1971_2025)
-str(INE_population_figures_1971_2025)
+head(Spain_population_1971_2025)
+str(Spain_population_1971_2025)
 
 # 1.3 Subset data for common dates in both data sets (1993-2024)
 Natural_increse_data_1993_2024<- Spain_natural_increase_1993_2024  %>% 
