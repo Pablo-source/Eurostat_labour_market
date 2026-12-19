@@ -64,9 +64,9 @@ comp_pop_change_joined_data <- left_join( x = Natural_increse_data_1993_2024,
                               y = Population_data_1993_2024,
                               by = "date_fmtd")
 
-comp_pop_change_data <- comp_pop_change_joined_data %>% mutate(
-  population_change = population - lag(population)
-    ) %>% select(date_fmtd,natural_growth,population_change)
+comp_pop_change_data <- comp_pop_change_joined_data %>% 
+  mutate(population_change = population - lag(population)) %>% 
+  select(date_fmtd,natural_growth,population_change)
 
 # 3. The demographic balancing equation
 # The demographic balancing equation calculates population change from births, deaths, and migration:
