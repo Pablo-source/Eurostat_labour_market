@@ -128,17 +128,26 @@ comp_pop_change_stacked <- pop_change_data_stacked_plot %>%
   drop_na()
 tail(comp_pop_change_stacked)
 
+# From previous adhoc palette, I choose colour 2 and 3 from Fidakahlo palette to fill stacked bar chart below
+# my_colours <- paletteer::paletteer_d("lisa::FridaKahlo")
+
 nationality_stacked_plot <- ggplot(comp_pop_change_stacked,
                                    aes(x = date, y = value, fill = component)) +
   geom_bar(stat = "identity") +
   labs(title = "Total population change by component (Natural Increase, Net Migration). 1993-2024",
-       substile = "Source: INE Spanish Office for National Statistics") +
-  scale_fill_brewer() +
-  scale_fill_discrete(labels = c("Natural Increase", "Net Migration")) + theme_light() +
-  scale_x_date(date_labels="%Y",date_breaks  ="2 year",
-               limits = as.Date(c("1993-01-01", "2025-01-01"))) 
+       subtitle = "Source: INE Spanish Office for National Statistics") + # Fixed typo from 'substile'
+  scale_fill_manual(
+    values = c(my_colours[2], my_colours[3]),          
+    labels = c("Natural Increase", "Net Migration")
+  ) +
+  theme_light() +
+  theme(    panel.grid.major.x = element_blank(), 
+            panel.grid.minor.x = element_blank()) +
+  scale_x_date(date_labels = "%Y", date_breaks = "2 year",
+               limits = as.Date(c("1993-01-01", "2025-01-01")))
 
 nationality_stacked_plot
 
+ggsave("demography_plots/08_population_change_components_1993_2025.png", width = 6.38, height = 5.80)
 
 
