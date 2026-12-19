@@ -90,8 +90,6 @@ comp_pop_change_components <- comp_pop_change_data %>%
 # Using {paletter} package
 # I choose the FridaKahlo palette for these plots below
 my_colours <- paletteer::paletteer_d("lisa::FridaKahlo")
-
-
 # <colors>
 #121510FF #6D8325FF #D6CFB7FF #E5AD4FFF #BD5630FF 
 
@@ -99,20 +97,27 @@ str(comp_pop_change_components)
 
 options(scipen=999)
 
-forign_population_plot <- Spain_population_nationality_fmt %>% 
-  ggplot(aes(x= date, y = foreign_population)) +
-  geom_bar(stat = "identity", fill = "cornflowerblue") +
-  labs(title = "Foreign population in Spain. 2005-2025 period",
-       substile = "Source: INE Spanish Office for National Statistics") +
-  theme_light() +
-  theme(axis.text.x = element_text(angle = + 90, hjust = 0.5, vjust = 0.5)) +
-  geom_text(aes(label = foreign_population),size = 1.8,position = position_dodge(width = 0.2),vjust = -0.30,hjust = 0.50) +
-  coord_cartesian( ylim=c(0,7500000), expand = FALSE )
-
-forign_population_plot
+# Using second colour from my adhoc colour palette based on FridaKahlo
 
 # 4.1 Total population change
+spain_total_population_change <- comp_pop_change_components %>% 
+  ggplot(aes(x= date, y = population_change)) +
+  geom_bar(stat = "identity", fill = my_colours[2]) +
+  labs(title = "Total population change in Spain. 2005-2025 period",
+       substile = "Source: INE Spanish Office for National Statistics") +
+  scale_x_date(date_labels="%Y",date_breaks  ="2 year",
+               limits = as.Date(c("1993-01-01", "2025-01-01"))) +
+  theme_light() +
+  theme(axis.title.x = element_blank(),axis.title.y=element_blank())
 
+ggsave("demography_plots/07_Spain_total_population_change_1993_2025.png", width = 6.38, height = 5.80)
+
+
+#theme(axis.text.x = element_text(angle = + 90, hjust = 0.5, vjust = 0.5)) +
+#geom_text(aes(label = foreign_population),size = 1.8,position = position_dodge(width = 0.2),vjust = -0.30,hjust = 0.50) +
+#coord_cartesian( ylim=c(0,7500000), expand = FALSE )
+
+forign_population_plot
 # 4.2 Stacked bar plot components of population change
 # ( Total population change = Natural increase + Net migration)
 
