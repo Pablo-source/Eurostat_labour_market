@@ -103,7 +103,7 @@ options(scipen=999)
 spain_total_population_change <- comp_pop_change_components %>% 
   ggplot(aes(x= date, y = population_change)) +
   geom_bar(stat = "identity", fill = my_colours[4]) +
-  labs(title = "Total population change in Spain. 2005-2025 period",
+  labs(title = "Total population change in Spain. 1993-2024 period",
        substile = "Source: INE Spanish Office for National Statistics") +
   scale_x_date(date_labels="%Y",date_breaks  ="2 year",
                limits = as.Date(c("1993-01-01", "2025-01-01"))) +
@@ -134,7 +134,7 @@ tail(comp_pop_change_stacked)
 nationality_stacked_plot <- ggplot(comp_pop_change_stacked,
                                    aes(x = date, y = value, fill = component)) +
   geom_bar(stat = "identity") +
-  labs(title = "Components of population change in Spain (Natural Increase, Net Migration).1993-2024",
+  labs(title = "Components of population change in Spain - Natural Increase, Net Migration.1993-2024",
        subtitle = "Source: INE Spanish Office for National Statistics") + # Fixed typo from 'substile'
   scale_fill_manual(
     values = c(my_colours[2], my_colours[3]),          
