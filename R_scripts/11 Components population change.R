@@ -121,5 +121,24 @@ forign_population_plot
 # 4.2 Stacked bar plot components of population change
 # ( Total population change = Natural increase + Net migration)
 
+pop_change_data_stacked_plot <- comp_pop_change_components |> select(date,natural_increase,net_migration)
+
+comp_pop_change_stacked <- pop_change_data_stacked_plot %>% 
+  pivot_longer(!date, names_to = "component", values_to = "value") |> 
+  drop_na()
+tail(comp_pop_change_stacked)
+
+nationality_stacked_plot <- ggplot(comp_pop_change_stacked,
+                                   aes(x = date, y = value, fill = component)) +
+  geom_bar(stat = "identity") +
+  labs(title = "Total population change by component (Natural Increase, Net Migration). 1993-2024",
+       substile = "Source: INE Spanish Office for National Statistics") +
+  scale_fill_brewer() +
+  scale_fill_discrete(labels = c("Natural Increase", "Net Migration")) + theme_light() +
+  scale_x_date(date_labels="%Y",date_breaks  ="2 year",
+               limits = as.Date(c("1993-01-01", "2025-01-01"))) 
+
+nationality_stacked_plot
+
 
 
