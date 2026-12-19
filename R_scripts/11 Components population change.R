@@ -134,7 +134,7 @@ tail(comp_pop_change_stacked)
 nationality_stacked_plot <- ggplot(comp_pop_change_stacked,
                                    aes(x = date, y = value, fill = component)) +
   geom_bar(stat = "identity") +
-  labs(title = "Total population change by component (Natural Increase, Net Migration). 1993-2024",
+  labs(title = "Components of population change in Spain (Natural Increase, Net Migration).1993-2024",
        subtitle = "Source: INE Spanish Office for National Statistics") + # Fixed typo from 'substile'
   scale_fill_manual(
     values = c(my_colours[2], my_colours[3]),          
@@ -155,4 +155,7 @@ ggsave("demography_plots/08_population_change_components_1993_2025.png", width =
 library(patchwork)
 
 # 5.1 Combine previous charts stack top-to-bottom
-combined_plot <- nationality_stacked_plot / second_plot
+combined_plot <- spain_total_population_change / nationality_stacked_plot
+combined_plot
+# Save as a single image
+ggsave("demography_plots/09_combined_population_charts.png", plot = combined_plot, width = 12, height = 6, dpi = 300)
