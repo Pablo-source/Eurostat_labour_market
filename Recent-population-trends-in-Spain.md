@@ -1,12 +1,12 @@
 Recent Spain population trends
 ================
 PLR
-2026-10-31
+2026-12-19
 
 ## Latest date this report was produced
 
-Today’s date is **31 October 2026**. This report was published on the
-week starting on **29 October 2026**.
+Today’s date is **19 December 2026**. This report was published on the
+week starting on **17 December 2026**.
 
 ## Obtaining Spain population data from official sources
 
@@ -236,20 +236,20 @@ Spain_nationlity_gt<- population_data_all_nationalities %>%
 Spain_nationlity_gt
 ```
 
-<div id="kfkhnwdezr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#kfkhnwdezr table {
+<div id="vesjixpamh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#vesjixpamh table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-&#10;#kfkhnwdezr thead, #kfkhnwdezr tbody, #kfkhnwdezr tfoot, #kfkhnwdezr tr, #kfkhnwdezr td, #kfkhnwdezr th {
+&#10;#vesjixpamh thead, #vesjixpamh tbody, #vesjixpamh tfoot, #vesjixpamh tr, #vesjixpamh td, #vesjixpamh th {
   border-style: none;
 }
-&#10;#kfkhnwdezr p {
+&#10;#vesjixpamh p {
   margin: 0;
   padding: 0;
 }
-&#10;#kfkhnwdezr .gt_table {
+&#10;#vesjixpamh .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -274,11 +274,11 @@ Spain_nationlity_gt
   border-left-width: 2px;
   border-left-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_caption {
+&#10;#vesjixpamh .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
-&#10;#kfkhnwdezr .gt_title {
+&#10;#vesjixpamh .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -289,7 +289,7 @@ Spain_nationlity_gt
   border-bottom-color: #FFFFFF;
   border-bottom-width: 0;
 }
-&#10;#kfkhnwdezr .gt_subtitle {
+&#10;#vesjixpamh .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -300,7 +300,7 @@ Spain_nationlity_gt
   border-top-color: #FFFFFF;
   border-top-width: 0;
 }
-&#10;#kfkhnwdezr .gt_heading {
+&#10;#vesjixpamh .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -311,12 +311,12 @@ Spain_nationlity_gt
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_bottom_border {
+&#10;#vesjixpamh .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_col_headings {
+&#10;#vesjixpamh .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -330,7 +330,7 @@ Spain_nationlity_gt
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_col_heading {
+&#10;#vesjixpamh .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -349,7 +349,7 @@ Spain_nationlity_gt
   padding-right: 5px;
   overflow-x: hidden;
 }
-&#10;#kfkhnwdezr .gt_column_spanner_outer {
+&#10;#vesjixpamh .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -360,13 +360,13 @@ Spain_nationlity_gt
   padding-left: 4px;
   padding-right: 4px;
 }
-&#10;#kfkhnwdezr .gt_column_spanner_outer:first-child {
+&#10;#vesjixpamh .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
-&#10;#kfkhnwdezr .gt_column_spanner_outer:last-child {
+&#10;#vesjixpamh .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
-&#10;#kfkhnwdezr .gt_column_spanner {
+&#10;#vesjixpamh .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -377,10 +377,10 @@ Spain_nationlity_gt
   display: inline-block;
   width: 100%;
 }
-&#10;#kfkhnwdezr .gt_spanner_row {
+&#10;#vesjixpamh .gt_spanner_row {
   border-bottom-style: hidden;
 }
-&#10;#kfkhnwdezr .gt_group_heading {
+&#10;#vesjixpamh .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -405,7 +405,7 @@ Spain_nationlity_gt
   vertical-align: middle;
   text-align: left;
 }
-&#10;#kfkhnwdezr .gt_empty_group_heading {
+&#10;#vesjixpamh .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -419,13 +419,13 @@ Spain_nationlity_gt
   border-bottom-color: #D3D3D3;
   vertical-align: middle;
 }
-&#10;#kfkhnwdezr .gt_from_md > :first-child {
+&#10;#vesjixpamh .gt_from_md > :first-child {
   margin-top: 0;
 }
-&#10;#kfkhnwdezr .gt_from_md > :last-child {
+&#10;#vesjixpamh .gt_from_md > :last-child {
   margin-bottom: 0;
 }
-&#10;#kfkhnwdezr .gt_row {
+&#10;#vesjixpamh .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -443,7 +443,7 @@ Spain_nationlity_gt
   vertical-align: middle;
   overflow-x: hidden;
 }
-&#10;#kfkhnwdezr .gt_stub {
+&#10;#vesjixpamh .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -455,7 +455,7 @@ Spain_nationlity_gt
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#kfkhnwdezr .gt_stub_row_group {
+&#10;#vesjixpamh .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -468,13 +468,13 @@ Spain_nationlity_gt
   padding-right: 5px;
   vertical-align: top;
 }
-&#10;#kfkhnwdezr .gt_row_group_first td {
+&#10;#vesjixpamh .gt_row_group_first td {
   border-top-width: 2px;
 }
-&#10;#kfkhnwdezr .gt_row_group_first th {
+&#10;#vesjixpamh .gt_row_group_first th {
   border-top-width: 2px;
 }
-&#10;#kfkhnwdezr .gt_summary_row {
+&#10;#vesjixpamh .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -483,14 +483,14 @@ Spain_nationlity_gt
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#kfkhnwdezr .gt_first_summary_row {
+&#10;#vesjixpamh .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_first_summary_row.thick {
+&#10;#vesjixpamh .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
-&#10;#kfkhnwdezr .gt_last_summary_row {
+&#10;#vesjixpamh .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -499,7 +499,7 @@ Spain_nationlity_gt
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_grand_summary_row {
+&#10;#vesjixpamh .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -508,7 +508,7 @@ Spain_nationlity_gt
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#kfkhnwdezr .gt_first_grand_summary_row {
+&#10;#vesjixpamh .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -517,7 +517,7 @@ Spain_nationlity_gt
   border-top-width: 6px;
   border-top-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_last_grand_summary_row_top {
+&#10;#vesjixpamh .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -526,10 +526,10 @@ Spain_nationlity_gt
   border-bottom-width: 6px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_striped {
+&#10;#vesjixpamh .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
-&#10;#kfkhnwdezr .gt_table_body {
+&#10;#vesjixpamh .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -537,7 +537,7 @@ Spain_nationlity_gt
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_footnotes {
+&#10;#vesjixpamh .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -550,7 +550,7 @@ Spain_nationlity_gt
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_footnote {
+&#10;#vesjixpamh .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -558,7 +558,7 @@ Spain_nationlity_gt
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#kfkhnwdezr .gt_sourcenotes {
+&#10;#vesjixpamh .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -571,64 +571,64 @@ Spain_nationlity_gt
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#kfkhnwdezr .gt_sourcenote {
+&#10;#vesjixpamh .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#kfkhnwdezr .gt_left {
+&#10;#vesjixpamh .gt_left {
   text-align: left;
 }
-&#10;#kfkhnwdezr .gt_center {
+&#10;#vesjixpamh .gt_center {
   text-align: center;
 }
-&#10;#kfkhnwdezr .gt_right {
+&#10;#vesjixpamh .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
-&#10;#kfkhnwdezr .gt_font_normal {
+&#10;#vesjixpamh .gt_font_normal {
   font-weight: normal;
 }
-&#10;#kfkhnwdezr .gt_font_bold {
+&#10;#vesjixpamh .gt_font_bold {
   font-weight: bold;
 }
-&#10;#kfkhnwdezr .gt_font_italic {
+&#10;#vesjixpamh .gt_font_italic {
   font-style: italic;
 }
-&#10;#kfkhnwdezr .gt_super {
+&#10;#vesjixpamh .gt_super {
   font-size: 65%;
 }
-&#10;#kfkhnwdezr .gt_footnote_marks {
+&#10;#vesjixpamh .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
-&#10;#kfkhnwdezr .gt_asterisk {
+&#10;#vesjixpamh .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
-&#10;#kfkhnwdezr .gt_indent_1 {
+&#10;#vesjixpamh .gt_indent_1 {
   text-indent: 5px;
 }
-&#10;#kfkhnwdezr .gt_indent_2 {
+&#10;#vesjixpamh .gt_indent_2 {
   text-indent: 10px;
 }
-&#10;#kfkhnwdezr .gt_indent_3 {
+&#10;#vesjixpamh .gt_indent_3 {
   text-indent: 15px;
 }
-&#10;#kfkhnwdezr .gt_indent_4 {
+&#10;#vesjixpamh .gt_indent_4 {
   text-indent: 20px;
 }
-&#10;#kfkhnwdezr .gt_indent_5 {
+&#10;#vesjixpamh .gt_indent_5 {
   text-indent: 25px;
 }
-&#10;#kfkhnwdezr .katex-display {
+&#10;#vesjixpamh .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
-&#10;#kfkhnwdezr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+&#10;#vesjixpamh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -650,92 +650,92 @@ Spain_nationlity_gt
   <tbody class="gt_table_body">
     <tr><td headers="Date" class="gt_row gt_right">2005-01-01</td>
 <td headers="Total" class="gt_row gt_right">43,296,335</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3,430,204</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">39,866,131</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3,430,204</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">39,866,131</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2006-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,009,969</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3,930,916</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,079,053</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3,930,916</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,079,053</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2007-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,784,659</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,449,434</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,335,225</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,449,434</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,335,225</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2008-01-01</td>
 <td headers="Total" class="gt_row gt_right">45,668,938</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,086,295</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,582,643</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,086,295</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,582,643</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2009-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,239,271</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,386,659</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,852,612</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,386,659</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,852,612</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2010-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,486,621</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,402,579</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,084,042</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,402,579</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,084,042</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2011-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,667,175</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,312,440</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,354,735</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,312,440</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,354,735</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2012-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,818,216</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,236,030</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,582,186</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,236,030</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,582,186</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2013-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,712,650</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,064,584</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,648,066</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,064,584</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,648,066</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2014-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,495,744</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,676,352</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,819,392</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,676,352</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,819,392</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2015-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,425,722</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,453,985</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,971,737</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,453,985</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,971,737</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2016-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,418,884</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,419,334</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,999,550</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,419,334</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,999,550</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2017-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,497,393</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,417,653</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,079,740</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,417,653</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,079,740</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2018-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,645,070</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,577,322</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,067,748</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,577,322</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,067,748</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2019-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,918,951</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,850,762</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,068,189</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,850,762</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,068,189</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2020-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,318,050</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,241,278</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,076,772</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,241,278</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,076,772</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2021-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,400,798</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,402,702</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,998,096</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,402,702</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,998,096</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2022-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,486,727</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,509,046</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,977,681</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,509,046</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,977,681</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2023-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,085,361</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,089,620</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,995,741</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,089,620</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,995,741</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2024-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,619,695</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,502,282</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,117,413</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,502,282</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,117,413</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2025-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,128,297</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,911,971</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,216,326</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,911,971</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,216,326</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2026-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,596,376</td>
-<td headers="Foreign nationals" class="gt_row gt_right">7,256,796</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,339,580</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">7,256,796</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,339,580</td></tr>
   </tbody>
   &#10;</table>
 </div>
@@ -758,20 +758,20 @@ Population in Spain by nationality. Index (Base 100 = 2016)
     ## #   foreign_population_YoY_perc <dbl>, date_day <chr>, date_month_eng <chr>,
     ## #   date_year <chr>, date_to_fmt <chr>
 
-<div id="hojkqzjcyh" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#hojkqzjcyh table {
+<div id="gpafnbvdfs" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#gpafnbvdfs table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-&#10;#hojkqzjcyh thead, #hojkqzjcyh tbody, #hojkqzjcyh tfoot, #hojkqzjcyh tr, #hojkqzjcyh td, #hojkqzjcyh th {
+&#10;#gpafnbvdfs thead, #gpafnbvdfs tbody, #gpafnbvdfs tfoot, #gpafnbvdfs tr, #gpafnbvdfs td, #gpafnbvdfs th {
   border-style: none;
 }
-&#10;#hojkqzjcyh p {
+&#10;#gpafnbvdfs p {
   margin: 0;
   padding: 0;
 }
-&#10;#hojkqzjcyh .gt_table {
+&#10;#gpafnbvdfs .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -796,11 +796,11 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-left-width: 2px;
   border-left-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_caption {
+&#10;#gpafnbvdfs .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
-&#10;#hojkqzjcyh .gt_title {
+&#10;#gpafnbvdfs .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -811,7 +811,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-bottom-color: #FFFFFF;
   border-bottom-width: 0;
 }
-&#10;#hojkqzjcyh .gt_subtitle {
+&#10;#gpafnbvdfs .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -822,7 +822,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-top-color: #FFFFFF;
   border-top-width: 0;
 }
-&#10;#hojkqzjcyh .gt_heading {
+&#10;#gpafnbvdfs .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -833,12 +833,12 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_bottom_border {
+&#10;#gpafnbvdfs .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_col_headings {
+&#10;#gpafnbvdfs .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -852,7 +852,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_col_heading {
+&#10;#gpafnbvdfs .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -871,7 +871,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-right: 5px;
   overflow-x: hidden;
 }
-&#10;#hojkqzjcyh .gt_column_spanner_outer {
+&#10;#gpafnbvdfs .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -882,13 +882,13 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-left: 4px;
   padding-right: 4px;
 }
-&#10;#hojkqzjcyh .gt_column_spanner_outer:first-child {
+&#10;#gpafnbvdfs .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
-&#10;#hojkqzjcyh .gt_column_spanner_outer:last-child {
+&#10;#gpafnbvdfs .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
-&#10;#hojkqzjcyh .gt_column_spanner {
+&#10;#gpafnbvdfs .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -899,10 +899,10 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   display: inline-block;
   width: 100%;
 }
-&#10;#hojkqzjcyh .gt_spanner_row {
+&#10;#gpafnbvdfs .gt_spanner_row {
   border-bottom-style: hidden;
 }
-&#10;#hojkqzjcyh .gt_group_heading {
+&#10;#gpafnbvdfs .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -927,7 +927,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   vertical-align: middle;
   text-align: left;
 }
-&#10;#hojkqzjcyh .gt_empty_group_heading {
+&#10;#gpafnbvdfs .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -941,13 +941,13 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-bottom-color: #D3D3D3;
   vertical-align: middle;
 }
-&#10;#hojkqzjcyh .gt_from_md > :first-child {
+&#10;#gpafnbvdfs .gt_from_md > :first-child {
   margin-top: 0;
 }
-&#10;#hojkqzjcyh .gt_from_md > :last-child {
+&#10;#gpafnbvdfs .gt_from_md > :last-child {
   margin-bottom: 0;
 }
-&#10;#hojkqzjcyh .gt_row {
+&#10;#gpafnbvdfs .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -965,7 +965,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   vertical-align: middle;
   overflow-x: hidden;
 }
-&#10;#hojkqzjcyh .gt_stub {
+&#10;#gpafnbvdfs .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -977,7 +977,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#hojkqzjcyh .gt_stub_row_group {
+&#10;#gpafnbvdfs .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -990,13 +990,13 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-right: 5px;
   vertical-align: top;
 }
-&#10;#hojkqzjcyh .gt_row_group_first td {
+&#10;#gpafnbvdfs .gt_row_group_first td {
   border-top-width: 2px;
 }
-&#10;#hojkqzjcyh .gt_row_group_first th {
+&#10;#gpafnbvdfs .gt_row_group_first th {
   border-top-width: 2px;
 }
-&#10;#hojkqzjcyh .gt_summary_row {
+&#10;#gpafnbvdfs .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1005,14 +1005,14 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#hojkqzjcyh .gt_first_summary_row {
+&#10;#gpafnbvdfs .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_first_summary_row.thick {
+&#10;#gpafnbvdfs .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
-&#10;#hojkqzjcyh .gt_last_summary_row {
+&#10;#gpafnbvdfs .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1021,7 +1021,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_grand_summary_row {
+&#10;#gpafnbvdfs .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1030,7 +1030,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#hojkqzjcyh .gt_first_grand_summary_row {
+&#10;#gpafnbvdfs .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1039,7 +1039,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-top-width: 6px;
   border-top-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_last_grand_summary_row_top {
+&#10;#gpafnbvdfs .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1048,10 +1048,10 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-bottom-width: 6px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_striped {
+&#10;#gpafnbvdfs .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
-&#10;#hojkqzjcyh .gt_table_body {
+&#10;#gpafnbvdfs .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1059,7 +1059,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_footnotes {
+&#10;#gpafnbvdfs .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1072,7 +1072,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_footnote {
+&#10;#gpafnbvdfs .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1080,7 +1080,7 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#hojkqzjcyh .gt_sourcenotes {
+&#10;#gpafnbvdfs .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1093,64 +1093,64 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#hojkqzjcyh .gt_sourcenote {
+&#10;#gpafnbvdfs .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#hojkqzjcyh .gt_left {
+&#10;#gpafnbvdfs .gt_left {
   text-align: left;
 }
-&#10;#hojkqzjcyh .gt_center {
+&#10;#gpafnbvdfs .gt_center {
   text-align: center;
 }
-&#10;#hojkqzjcyh .gt_right {
+&#10;#gpafnbvdfs .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
-&#10;#hojkqzjcyh .gt_font_normal {
+&#10;#gpafnbvdfs .gt_font_normal {
   font-weight: normal;
 }
-&#10;#hojkqzjcyh .gt_font_bold {
+&#10;#gpafnbvdfs .gt_font_bold {
   font-weight: bold;
 }
-&#10;#hojkqzjcyh .gt_font_italic {
+&#10;#gpafnbvdfs .gt_font_italic {
   font-style: italic;
 }
-&#10;#hojkqzjcyh .gt_super {
+&#10;#gpafnbvdfs .gt_super {
   font-size: 65%;
 }
-&#10;#hojkqzjcyh .gt_footnote_marks {
+&#10;#gpafnbvdfs .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
-&#10;#hojkqzjcyh .gt_asterisk {
+&#10;#gpafnbvdfs .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
-&#10;#hojkqzjcyh .gt_indent_1 {
+&#10;#gpafnbvdfs .gt_indent_1 {
   text-indent: 5px;
 }
-&#10;#hojkqzjcyh .gt_indent_2 {
+&#10;#gpafnbvdfs .gt_indent_2 {
   text-indent: 10px;
 }
-&#10;#hojkqzjcyh .gt_indent_3 {
+&#10;#gpafnbvdfs .gt_indent_3 {
   text-indent: 15px;
 }
-&#10;#hojkqzjcyh .gt_indent_4 {
+&#10;#gpafnbvdfs .gt_indent_4 {
   text-indent: 20px;
 }
-&#10;#hojkqzjcyh .gt_indent_5 {
+&#10;#gpafnbvdfs .gt_indent_5 {
   text-indent: 25px;
 }
-&#10;#hojkqzjcyh .katex-display {
+&#10;#gpafnbvdfs .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
-&#10;#hojkqzjcyh div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+&#10;#gpafnbvdfs div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1177,93 +1177,93 @@ Population in Spain by nationality. Index (Base 100 = 2016)
   </thead>
   <tbody class="gt_table_body">
     <tr><td headers="Date" class="gt_row gt_right">2005-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">95</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">67</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">98</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">95</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">67</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">98</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2006-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">96</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">77</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">99</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">96</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">77</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">99</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2007-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">98</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">87</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">99</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">98</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">87</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">99</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2008-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">100</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">100</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">100</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">100</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">100</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">100</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2009-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">101</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">106</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">101</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">101</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">106</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">101</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2010-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">106</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">101</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">106</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">101</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2011-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">104</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">102</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">104</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">102</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2012-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">103</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">103</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">102</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">103</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">103</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">102</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2013-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">100</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">100</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2014-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">92</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">92</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2015-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">88</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">88</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2016-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">87</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">87</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2017-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">87</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">87</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2018-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">102</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">90</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">102</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">90</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2019-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">103</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">95</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">103</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">95</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2020-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">104</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">103</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">104</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">103</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2021-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">104</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">106</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">104</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">106</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2022-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">104</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">108</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">104</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">108</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2023-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">105</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">120</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">103</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">105</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">120</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">103</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2024-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">106</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">128</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">106</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">128</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2025-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">108</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">136</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">108</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">136</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
     <tr><td headers="Date" class="gt_row gt_right">2026-01-01</td>
-<td headers="Total base 2008" class="gt_row gt_right">109</td>
-<td headers="Foreign nationals base 2008" class="gt_row gt_right">143</td>
-<td headers="Spanish nationals base 2008" class="gt_row gt_right">104</td></tr>
+<td headers="Total-base-2008" class="gt_row gt_right">109</td>
+<td headers="Foreign-nationals-base-2008" class="gt_row gt_right">143</td>
+<td headers="Spanish-nationals-base-2008" class="gt_row gt_right">104</td></tr>
   </tbody>
   &#10;</table>
 </div>
@@ -1303,20 +1303,20 @@ population_data_fmt
 This data below shows population change by year for total population,
 spanish nationals and foreign nationals population
 
-<div id="dkidtrczcb" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#dkidtrczcb table {
+<div id="annjlhmvwg" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#annjlhmvwg table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-&#10;#dkidtrczcb thead, #dkidtrczcb tbody, #dkidtrczcb tfoot, #dkidtrczcb tr, #dkidtrczcb td, #dkidtrczcb th {
+&#10;#annjlhmvwg thead, #annjlhmvwg tbody, #annjlhmvwg tfoot, #annjlhmvwg tr, #annjlhmvwg td, #annjlhmvwg th {
   border-style: none;
 }
-&#10;#dkidtrczcb p {
+&#10;#annjlhmvwg p {
   margin: 0;
   padding: 0;
 }
-&#10;#dkidtrczcb .gt_table {
+&#10;#annjlhmvwg .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1341,11 +1341,11 @@ spanish nationals and foreign nationals population
   border-left-width: 2px;
   border-left-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_caption {
+&#10;#annjlhmvwg .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
-&#10;#dkidtrczcb .gt_title {
+&#10;#annjlhmvwg .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1356,7 +1356,7 @@ spanish nationals and foreign nationals population
   border-bottom-color: #FFFFFF;
   border-bottom-width: 0;
 }
-&#10;#dkidtrczcb .gt_subtitle {
+&#10;#annjlhmvwg .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1367,7 +1367,7 @@ spanish nationals and foreign nationals population
   border-top-color: #FFFFFF;
   border-top-width: 0;
 }
-&#10;#dkidtrczcb .gt_heading {
+&#10;#annjlhmvwg .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1378,12 +1378,12 @@ spanish nationals and foreign nationals population
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_bottom_border {
+&#10;#annjlhmvwg .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_col_headings {
+&#10;#annjlhmvwg .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1397,7 +1397,7 @@ spanish nationals and foreign nationals population
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_col_heading {
+&#10;#annjlhmvwg .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1416,7 +1416,7 @@ spanish nationals and foreign nationals population
   padding-right: 5px;
   overflow-x: hidden;
 }
-&#10;#dkidtrczcb .gt_column_spanner_outer {
+&#10;#annjlhmvwg .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1427,13 +1427,13 @@ spanish nationals and foreign nationals population
   padding-left: 4px;
   padding-right: 4px;
 }
-&#10;#dkidtrczcb .gt_column_spanner_outer:first-child {
+&#10;#annjlhmvwg .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
-&#10;#dkidtrczcb .gt_column_spanner_outer:last-child {
+&#10;#annjlhmvwg .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
-&#10;#dkidtrczcb .gt_column_spanner {
+&#10;#annjlhmvwg .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1444,10 +1444,10 @@ spanish nationals and foreign nationals population
   display: inline-block;
   width: 100%;
 }
-&#10;#dkidtrczcb .gt_spanner_row {
+&#10;#annjlhmvwg .gt_spanner_row {
   border-bottom-style: hidden;
 }
-&#10;#dkidtrczcb .gt_group_heading {
+&#10;#annjlhmvwg .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1472,7 +1472,7 @@ spanish nationals and foreign nationals population
   vertical-align: middle;
   text-align: left;
 }
-&#10;#dkidtrczcb .gt_empty_group_heading {
+&#10;#annjlhmvwg .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1486,13 +1486,13 @@ spanish nationals and foreign nationals population
   border-bottom-color: #D3D3D3;
   vertical-align: middle;
 }
-&#10;#dkidtrczcb .gt_from_md > :first-child {
+&#10;#annjlhmvwg .gt_from_md > :first-child {
   margin-top: 0;
 }
-&#10;#dkidtrczcb .gt_from_md > :last-child {
+&#10;#annjlhmvwg .gt_from_md > :last-child {
   margin-bottom: 0;
 }
-&#10;#dkidtrczcb .gt_row {
+&#10;#annjlhmvwg .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1510,7 +1510,7 @@ spanish nationals and foreign nationals population
   vertical-align: middle;
   overflow-x: hidden;
 }
-&#10;#dkidtrczcb .gt_stub {
+&#10;#annjlhmvwg .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1522,7 +1522,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#dkidtrczcb .gt_stub_row_group {
+&#10;#annjlhmvwg .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1535,13 +1535,13 @@ spanish nationals and foreign nationals population
   padding-right: 5px;
   vertical-align: top;
 }
-&#10;#dkidtrczcb .gt_row_group_first td {
+&#10;#annjlhmvwg .gt_row_group_first td {
   border-top-width: 2px;
 }
-&#10;#dkidtrczcb .gt_row_group_first th {
+&#10;#annjlhmvwg .gt_row_group_first th {
   border-top-width: 2px;
 }
-&#10;#dkidtrczcb .gt_summary_row {
+&#10;#annjlhmvwg .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1550,14 +1550,14 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#dkidtrczcb .gt_first_summary_row {
+&#10;#annjlhmvwg .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_first_summary_row.thick {
+&#10;#annjlhmvwg .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
-&#10;#dkidtrczcb .gt_last_summary_row {
+&#10;#annjlhmvwg .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1566,7 +1566,7 @@ spanish nationals and foreign nationals population
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_grand_summary_row {
+&#10;#annjlhmvwg .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1575,7 +1575,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#dkidtrczcb .gt_first_grand_summary_row {
+&#10;#annjlhmvwg .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1584,7 +1584,7 @@ spanish nationals and foreign nationals population
   border-top-width: 6px;
   border-top-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_last_grand_summary_row_top {
+&#10;#annjlhmvwg .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1593,10 +1593,10 @@ spanish nationals and foreign nationals population
   border-bottom-width: 6px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_striped {
+&#10;#annjlhmvwg .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
-&#10;#dkidtrczcb .gt_table_body {
+&#10;#annjlhmvwg .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1604,7 +1604,7 @@ spanish nationals and foreign nationals population
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_footnotes {
+&#10;#annjlhmvwg .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1617,7 +1617,7 @@ spanish nationals and foreign nationals population
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_footnote {
+&#10;#annjlhmvwg .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1625,7 +1625,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#dkidtrczcb .gt_sourcenotes {
+&#10;#annjlhmvwg .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1638,64 +1638,64 @@ spanish nationals and foreign nationals population
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#dkidtrczcb .gt_sourcenote {
+&#10;#annjlhmvwg .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#dkidtrczcb .gt_left {
+&#10;#annjlhmvwg .gt_left {
   text-align: left;
 }
-&#10;#dkidtrczcb .gt_center {
+&#10;#annjlhmvwg .gt_center {
   text-align: center;
 }
-&#10;#dkidtrczcb .gt_right {
+&#10;#annjlhmvwg .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
-&#10;#dkidtrczcb .gt_font_normal {
+&#10;#annjlhmvwg .gt_font_normal {
   font-weight: normal;
 }
-&#10;#dkidtrczcb .gt_font_bold {
+&#10;#annjlhmvwg .gt_font_bold {
   font-weight: bold;
 }
-&#10;#dkidtrczcb .gt_font_italic {
+&#10;#annjlhmvwg .gt_font_italic {
   font-style: italic;
 }
-&#10;#dkidtrczcb .gt_super {
+&#10;#annjlhmvwg .gt_super {
   font-size: 65%;
 }
-&#10;#dkidtrczcb .gt_footnote_marks {
+&#10;#annjlhmvwg .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
-&#10;#dkidtrczcb .gt_asterisk {
+&#10;#annjlhmvwg .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
-&#10;#dkidtrczcb .gt_indent_1 {
+&#10;#annjlhmvwg .gt_indent_1 {
   text-indent: 5px;
 }
-&#10;#dkidtrczcb .gt_indent_2 {
+&#10;#annjlhmvwg .gt_indent_2 {
   text-indent: 10px;
 }
-&#10;#dkidtrczcb .gt_indent_3 {
+&#10;#annjlhmvwg .gt_indent_3 {
   text-indent: 15px;
 }
-&#10;#dkidtrczcb .gt_indent_4 {
+&#10;#annjlhmvwg .gt_indent_4 {
   text-indent: 20px;
 }
-&#10;#dkidtrczcb .gt_indent_5 {
+&#10;#annjlhmvwg .gt_indent_5 {
   text-indent: 25px;
 }
-&#10;#dkidtrczcb .katex-display {
+&#10;#annjlhmvwg .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
-&#10;#dkidtrczcb div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+&#10;#annjlhmvwg div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1729,176 +1729,176 @@ spanish nationals and foreign nationals population
   <tbody class="gt_table_body">
     <tr><td headers="date" class="gt_row gt_right">2005-01-01</td>
 <td headers="Total" class="gt_row gt_right">43,296,335</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3,430,204</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">39,866,131</td>
-<td headers="Total change" class="gt_row gt_right">NA</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">NA</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">NA</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3,430,204</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">39,866,131</td>
+<td headers="Total-change" class="gt_row gt_right">NA</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">NA</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">NA</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2006-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,009,969</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3,930,916</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,079,053</td>
-<td headers="Total change" class="gt_row gt_right">713,634</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">500,712</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">212,922</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3,930,916</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,079,053</td>
+<td headers="Total-change" class="gt_row gt_right">713,634</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">500,712</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">212,922</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2007-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,784,659</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,449,434</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,335,225</td>
-<td headers="Total change" class="gt_row gt_right">774,690</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">518,518</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">256,172</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,449,434</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,335,225</td>
+<td headers="Total-change" class="gt_row gt_right">774,690</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">518,518</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">256,172</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2008-01-01</td>
 <td headers="Total" class="gt_row gt_right">45,668,938</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,086,295</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,582,643</td>
-<td headers="Total change" class="gt_row gt_right">884,279</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">636,861</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">247,418</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,086,295</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,582,643</td>
+<td headers="Total-change" class="gt_row gt_right">884,279</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">636,861</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">247,418</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2009-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,239,271</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,386,659</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40,852,612</td>
-<td headers="Total change" class="gt_row gt_right">570,333</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">300,364</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">269,969</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,386,659</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40,852,612</td>
+<td headers="Total-change" class="gt_row gt_right">570,333</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">300,364</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">269,969</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2010-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,486,621</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,402,579</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,084,042</td>
-<td headers="Total change" class="gt_row gt_right">247,350</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">15,920</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">231,430</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,402,579</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,084,042</td>
+<td headers="Total-change" class="gt_row gt_right">247,350</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">15,920</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">231,430</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2011-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,667,175</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,312,440</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,354,735</td>
-<td headers="Total change" class="gt_row gt_right">180,554</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−90,139</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">270,693</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,312,440</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,354,735</td>
+<td headers="Total-change" class="gt_row gt_right">180,554</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−90,139</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">270,693</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2012-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,818,216</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,236,030</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,582,186</td>
-<td headers="Total change" class="gt_row gt_right">151,041</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−76,410</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">227,451</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,236,030</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,582,186</td>
+<td headers="Total-change" class="gt_row gt_right">151,041</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−76,410</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">227,451</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2013-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,712,650</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,064,584</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,648,066</td>
-<td headers="Total change" class="gt_row gt_right">−105,566</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−171,446</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">65,880</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,064,584</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,648,066</td>
+<td headers="Total-change" class="gt_row gt_right">−105,566</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−171,446</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">65,880</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2014-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,495,744</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,676,352</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,819,392</td>
-<td headers="Total change" class="gt_row gt_right">−216,906</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−388,232</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">171,326</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,676,352</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,819,392</td>
+<td headers="Total-change" class="gt_row gt_right">−216,906</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−388,232</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">171,326</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2015-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,425,722</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,453,985</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,971,737</td>
-<td headers="Total change" class="gt_row gt_right">−70,022</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−222,367</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">152,345</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,453,985</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,971,737</td>
+<td headers="Total-change" class="gt_row gt_right">−70,022</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−222,367</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">152,345</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2016-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,418,884</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,419,334</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,999,550</td>
-<td headers="Total change" class="gt_row gt_right">−6,838</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−34,651</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">27,813</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,419,334</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,999,550</td>
+<td headers="Total-change" class="gt_row gt_right">−6,838</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−34,651</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">27,813</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2017-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,497,393</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,417,653</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,079,740</td>
-<td headers="Total change" class="gt_row gt_right">78,509</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">−1,681</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">80,190</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,417,653</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,079,740</td>
+<td headers="Total-change" class="gt_row gt_right">78,509</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">−1,681</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">80,190</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2018-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,645,070</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,577,322</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,067,748</td>
-<td headers="Total change" class="gt_row gt_right">147,677</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">159,669</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">−11,992</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,577,322</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,067,748</td>
+<td headers="Total-change" class="gt_row gt_right">147,677</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">159,669</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">−11,992</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2019-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,918,951</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4,850,762</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,068,189</td>
-<td headers="Total change" class="gt_row gt_right">273,881</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">273,440</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">441</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4,850,762</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,068,189</td>
+<td headers="Total-change" class="gt_row gt_right">273,881</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">273,440</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">441</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2020-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,318,050</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,241,278</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,076,772</td>
-<td headers="Total change" class="gt_row gt_right">399,099</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">390,516</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">8,583</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,241,278</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,076,772</td>
+<td headers="Total-change" class="gt_row gt_right">399,099</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">390,516</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">8,583</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2021-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,400,798</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,402,702</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,998,096</td>
-<td headers="Total change" class="gt_row gt_right">82,748</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">161,424</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">−78,676</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,402,702</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,998,096</td>
+<td headers="Total-change" class="gt_row gt_right">82,748</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">161,424</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">−78,676</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2022-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,486,727</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5,509,046</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,977,681</td>
-<td headers="Total change" class="gt_row gt_right">85,929</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">106,344</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">−20,415</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5,509,046</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,977,681</td>
+<td headers="Total-change" class="gt_row gt_right">85,929</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">106,344</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">−20,415</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2023-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,085,361</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,089,620</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41,995,741</td>
-<td headers="Total change" class="gt_row gt_right">598,634</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">580,574</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">18,060</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,089,620</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41,995,741</td>
+<td headers="Total-change" class="gt_row gt_right">598,634</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">580,574</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">18,060</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2024-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,619,695</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,502,282</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,117,413</td>
-<td headers="Total change" class="gt_row gt_right">534,334</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">412,662</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">121,672</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,502,282</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,117,413</td>
+<td headers="Total-change" class="gt_row gt_right">534,334</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">412,662</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">121,672</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2025-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,128,297</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6,911,971</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,216,326</td>
-<td headers="Total change" class="gt_row gt_right">508,602</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">409,689</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">98,913</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6,911,971</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,216,326</td>
+<td headers="Total-change" class="gt_row gt_right">508,602</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">409,689</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">98,913</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2026-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,596,376</td>
-<td headers="Foreign nationals" class="gt_row gt_right">7,256,796</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42,339,580</td>
-<td headers="Total change" class="gt_row gt_right">468,079</td>
-<td headers="Foreign nationals change" class="gt_row gt_right">344,825</td>
-<td headers="Spanish nationals change" class="gt_row gt_right">123,254</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">7,256,796</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42,339,580</td>
+<td headers="Total-change" class="gt_row gt_right">468,079</td>
+<td headers="Foreign-nationals-change" class="gt_row gt_right">344,825</td>
+<td headers="Spanish-nationals-change" class="gt_row gt_right">123,254</td></tr>
   </tbody>
   &#10;</table>
 </div>
 
-<div id="knyhjhpfgd" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#knyhjhpfgd table {
+<div id="mtuwdgsnqv" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#mtuwdgsnqv table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-&#10;#knyhjhpfgd thead, #knyhjhpfgd tbody, #knyhjhpfgd tfoot, #knyhjhpfgd tr, #knyhjhpfgd td, #knyhjhpfgd th {
+&#10;#mtuwdgsnqv thead, #mtuwdgsnqv tbody, #mtuwdgsnqv tfoot, #mtuwdgsnqv tr, #mtuwdgsnqv td, #mtuwdgsnqv th {
   border-style: none;
 }
-&#10;#knyhjhpfgd p {
+&#10;#mtuwdgsnqv p {
   margin: 0;
   padding: 0;
 }
-&#10;#knyhjhpfgd .gt_table {
+&#10;#mtuwdgsnqv .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1923,11 +1923,11 @@ spanish nationals and foreign nationals population
   border-left-width: 2px;
   border-left-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_caption {
+&#10;#mtuwdgsnqv .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
-&#10;#knyhjhpfgd .gt_title {
+&#10;#mtuwdgsnqv .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1938,7 +1938,7 @@ spanish nationals and foreign nationals population
   border-bottom-color: #FFFFFF;
   border-bottom-width: 0;
 }
-&#10;#knyhjhpfgd .gt_subtitle {
+&#10;#mtuwdgsnqv .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1949,7 +1949,7 @@ spanish nationals and foreign nationals population
   border-top-color: #FFFFFF;
   border-top-width: 0;
 }
-&#10;#knyhjhpfgd .gt_heading {
+&#10;#mtuwdgsnqv .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1960,12 +1960,12 @@ spanish nationals and foreign nationals population
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_bottom_border {
+&#10;#mtuwdgsnqv .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_col_headings {
+&#10;#mtuwdgsnqv .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1979,7 +1979,7 @@ spanish nationals and foreign nationals population
   border-right-width: 1px;
   border-right-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_col_heading {
+&#10;#mtuwdgsnqv .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1998,7 +1998,7 @@ spanish nationals and foreign nationals population
   padding-right: 5px;
   overflow-x: hidden;
 }
-&#10;#knyhjhpfgd .gt_column_spanner_outer {
+&#10;#mtuwdgsnqv .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2009,13 +2009,13 @@ spanish nationals and foreign nationals population
   padding-left: 4px;
   padding-right: 4px;
 }
-&#10;#knyhjhpfgd .gt_column_spanner_outer:first-child {
+&#10;#mtuwdgsnqv .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
-&#10;#knyhjhpfgd .gt_column_spanner_outer:last-child {
+&#10;#mtuwdgsnqv .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
-&#10;#knyhjhpfgd .gt_column_spanner {
+&#10;#mtuwdgsnqv .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -2026,10 +2026,10 @@ spanish nationals and foreign nationals population
   display: inline-block;
   width: 100%;
 }
-&#10;#knyhjhpfgd .gt_spanner_row {
+&#10;#mtuwdgsnqv .gt_spanner_row {
   border-bottom-style: hidden;
 }
-&#10;#knyhjhpfgd .gt_group_heading {
+&#10;#mtuwdgsnqv .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2054,7 +2054,7 @@ spanish nationals and foreign nationals population
   vertical-align: middle;
   text-align: left;
 }
-&#10;#knyhjhpfgd .gt_empty_group_heading {
+&#10;#mtuwdgsnqv .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -2068,13 +2068,13 @@ spanish nationals and foreign nationals population
   border-bottom-color: #D3D3D3;
   vertical-align: middle;
 }
-&#10;#knyhjhpfgd .gt_from_md > :first-child {
+&#10;#mtuwdgsnqv .gt_from_md > :first-child {
   margin-top: 0;
 }
-&#10;#knyhjhpfgd .gt_from_md > :last-child {
+&#10;#mtuwdgsnqv .gt_from_md > :last-child {
   margin-bottom: 0;
 }
-&#10;#knyhjhpfgd .gt_row {
+&#10;#mtuwdgsnqv .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2092,7 +2092,7 @@ spanish nationals and foreign nationals population
   vertical-align: middle;
   overflow-x: hidden;
 }
-&#10;#knyhjhpfgd .gt_stub {
+&#10;#mtuwdgsnqv .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2104,7 +2104,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#knyhjhpfgd .gt_stub_row_group {
+&#10;#mtuwdgsnqv .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -2117,13 +2117,13 @@ spanish nationals and foreign nationals population
   padding-right: 5px;
   vertical-align: top;
 }
-&#10;#knyhjhpfgd .gt_row_group_first td {
+&#10;#mtuwdgsnqv .gt_row_group_first td {
   border-top-width: 2px;
 }
-&#10;#knyhjhpfgd .gt_row_group_first th {
+&#10;#mtuwdgsnqv .gt_row_group_first th {
   border-top-width: 2px;
 }
-&#10;#knyhjhpfgd .gt_summary_row {
+&#10;#mtuwdgsnqv .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2132,14 +2132,14 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#knyhjhpfgd .gt_first_summary_row {
+&#10;#mtuwdgsnqv .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_first_summary_row.thick {
+&#10;#mtuwdgsnqv .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
-&#10;#knyhjhpfgd .gt_last_summary_row {
+&#10;#mtuwdgsnqv .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2148,7 +2148,7 @@ spanish nationals and foreign nationals population
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_grand_summary_row {
+&#10;#mtuwdgsnqv .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -2157,7 +2157,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#knyhjhpfgd .gt_first_grand_summary_row {
+&#10;#mtuwdgsnqv .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2166,7 +2166,7 @@ spanish nationals and foreign nationals population
   border-top-width: 6px;
   border-top-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_last_grand_summary_row_top {
+&#10;#mtuwdgsnqv .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -2175,10 +2175,10 @@ spanish nationals and foreign nationals population
   border-bottom-width: 6px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_striped {
+&#10;#mtuwdgsnqv .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
-&#10;#knyhjhpfgd .gt_table_body {
+&#10;#mtuwdgsnqv .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -2186,7 +2186,7 @@ spanish nationals and foreign nationals population
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_footnotes {
+&#10;#mtuwdgsnqv .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2199,7 +2199,7 @@ spanish nationals and foreign nationals population
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_footnote {
+&#10;#mtuwdgsnqv .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -2207,7 +2207,7 @@ spanish nationals and foreign nationals population
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#knyhjhpfgd .gt_sourcenotes {
+&#10;#mtuwdgsnqv .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -2220,64 +2220,64 @@ spanish nationals and foreign nationals population
   border-right-width: 2px;
   border-right-color: #D3D3D3;
 }
-&#10;#knyhjhpfgd .gt_sourcenote {
+&#10;#mtuwdgsnqv .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
   padding-left: 5px;
   padding-right: 5px;
 }
-&#10;#knyhjhpfgd .gt_left {
+&#10;#mtuwdgsnqv .gt_left {
   text-align: left;
 }
-&#10;#knyhjhpfgd .gt_center {
+&#10;#mtuwdgsnqv .gt_center {
   text-align: center;
 }
-&#10;#knyhjhpfgd .gt_right {
+&#10;#mtuwdgsnqv .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
-&#10;#knyhjhpfgd .gt_font_normal {
+&#10;#mtuwdgsnqv .gt_font_normal {
   font-weight: normal;
 }
-&#10;#knyhjhpfgd .gt_font_bold {
+&#10;#mtuwdgsnqv .gt_font_bold {
   font-weight: bold;
 }
-&#10;#knyhjhpfgd .gt_font_italic {
+&#10;#mtuwdgsnqv .gt_font_italic {
   font-style: italic;
 }
-&#10;#knyhjhpfgd .gt_super {
+&#10;#mtuwdgsnqv .gt_super {
   font-size: 65%;
 }
-&#10;#knyhjhpfgd .gt_footnote_marks {
+&#10;#mtuwdgsnqv .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
-&#10;#knyhjhpfgd .gt_asterisk {
+&#10;#mtuwdgsnqv .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
-&#10;#knyhjhpfgd .gt_indent_1 {
+&#10;#mtuwdgsnqv .gt_indent_1 {
   text-indent: 5px;
 }
-&#10;#knyhjhpfgd .gt_indent_2 {
+&#10;#mtuwdgsnqv .gt_indent_2 {
   text-indent: 10px;
 }
-&#10;#knyhjhpfgd .gt_indent_3 {
+&#10;#mtuwdgsnqv .gt_indent_3 {
   text-indent: 15px;
 }
-&#10;#knyhjhpfgd .gt_indent_4 {
+&#10;#mtuwdgsnqv .gt_indent_4 {
   text-indent: 20px;
 }
-&#10;#knyhjhpfgd .gt_indent_5 {
+&#10;#mtuwdgsnqv .gt_indent_5 {
   text-indent: 25px;
 }
-&#10;#knyhjhpfgd .katex-display {
+&#10;#mtuwdgsnqv .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
-&#10;#knyhjhpfgd div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+&#10;#mtuwdgsnqv div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2315,202 +2315,202 @@ spanish nationals and foreign nationals population
   <tbody class="gt_table_body">
     <tr><td headers="date" class="gt_row gt_right">2005-01-01</td>
 <td headers="Total" class="gt_row gt_right">43,296,335</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3430204</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">39866131</td>
-<td headers="YoY change" class="gt_row gt_right">NA</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">NA</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">NA</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">NA</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">NA</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3430204</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">39866131</td>
+<td headers="YoY-change" class="gt_row gt_right">NA</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">NA</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">NA</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">NA</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">NA</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2006-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,009,969</td>
-<td headers="Foreign nationals" class="gt_row gt_right">3930916</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40079053</td>
-<td headers="YoY change" class="gt_row gt_right">713,634</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">500,712</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">212,922</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+14.6%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.5%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">3930916</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40079053</td>
+<td headers="YoY-change" class="gt_row gt_right">713,634</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">500,712</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">212,922</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+14.6%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.5%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2007-01-01</td>
 <td headers="Total" class="gt_row gt_right">44,784,659</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4449434</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40335225</td>
-<td headers="YoY change" class="gt_row gt_right">774,690</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">518,518</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">256,172</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+13.2%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.6%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4449434</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40335225</td>
+<td headers="YoY-change" class="gt_row gt_right">774,690</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">518,518</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">256,172</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+13.2%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.6%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2008-01-01</td>
 <td headers="Total" class="gt_row gt_right">45,668,938</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5086295</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40582643</td>
-<td headers="YoY change" class="gt_row gt_right">884,279</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">636,861</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">247,418</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+14.3%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.6%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5086295</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40582643</td>
+<td headers="YoY-change" class="gt_row gt_right">884,279</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">636,861</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">247,418</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+14.3%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.6%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2009-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,239,271</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5386659</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">40852612</td>
-<td headers="YoY change" class="gt_row gt_right">570,333</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">300,364</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">269,969</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+5.9%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.7%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5386659</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">40852612</td>
+<td headers="YoY-change" class="gt_row gt_right">570,333</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">300,364</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">269,969</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+5.9%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.7%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2010-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,486,621</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5402579</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41084042</td>
-<td headers="YoY change" class="gt_row gt_right">247,350</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">15,920</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">231,430</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+0.3%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.6%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5402579</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41084042</td>
+<td headers="YoY-change" class="gt_row gt_right">247,350</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">15,920</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">231,430</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+0.3%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.6%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2011-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,667,175</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5312440</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41354735</td>
-<td headers="YoY change" class="gt_row gt_right">180,554</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−90,139</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">270,693</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−1.7%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.7%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5312440</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41354735</td>
+<td headers="YoY-change" class="gt_row gt_right">180,554</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−90,139</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">270,693</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−1.7%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.7%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2012-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,818,216</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5236030</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41582186</td>
-<td headers="YoY change" class="gt_row gt_right">151,041</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−76,410</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">227,451</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−1.4%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.5%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5236030</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41582186</td>
+<td headers="YoY-change" class="gt_row gt_right">151,041</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−76,410</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">227,451</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−1.4%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.5%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2013-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,712,650</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5064584</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41648066</td>
-<td headers="YoY change" class="gt_row gt_right">−105,566</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−171,446</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">65,880</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−3.3%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.2%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5064584</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41648066</td>
+<td headers="YoY-change" class="gt_row gt_right">−105,566</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−171,446</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">65,880</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−3.3%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.2%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2014-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,495,744</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4676352</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41819392</td>
-<td headers="YoY change" class="gt_row gt_right">−216,906</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−388,232</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">171,326</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−7.7%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.4%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4676352</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41819392</td>
+<td headers="YoY-change" class="gt_row gt_right">−216,906</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−388,232</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">171,326</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−7.7%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.4%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2015-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,425,722</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4453985</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41971737</td>
-<td headers="YoY change" class="gt_row gt_right">−70,022</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−222,367</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">152,345</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−4.8%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.4%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4453985</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41971737</td>
+<td headers="YoY-change" class="gt_row gt_right">−70,022</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−222,367</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">152,345</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−4.8%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.4%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2016-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,418,884</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4419334</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41999550</td>
-<td headers="YoY change" class="gt_row gt_right">−6,838</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−34,651</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">27,813</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−0.8%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.1%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4419334</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41999550</td>
+<td headers="YoY-change" class="gt_row gt_right">−6,838</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−34,651</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">27,813</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−0.8%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.1%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2017-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,497,393</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4417653</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42079740</td>
-<td headers="YoY change" class="gt_row gt_right">78,509</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">−1,681</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">80,190</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">−0.0%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.2%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4417653</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42079740</td>
+<td headers="YoY-change" class="gt_row gt_right">78,509</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">−1,681</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">80,190</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">−0.0%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.2%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2018-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,645,070</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4577322</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42067748</td>
-<td headers="YoY change" class="gt_row gt_right">147,677</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">159,669</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">−11,992</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+3.6%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">−0.0%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4577322</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42067748</td>
+<td headers="YoY-change" class="gt_row gt_right">147,677</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">159,669</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">−11,992</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+3.6%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">−0.0%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2019-01-01</td>
 <td headers="Total" class="gt_row gt_right">46,918,951</td>
-<td headers="Foreign nationals" class="gt_row gt_right">4850762</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42068189</td>
-<td headers="YoY change" class="gt_row gt_right">273,881</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">273,440</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">441</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+6.0%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.0%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">4850762</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42068189</td>
+<td headers="YoY-change" class="gt_row gt_right">273,881</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">273,440</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">441</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+6.0%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.0%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2020-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,318,050</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5241278</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42076772</td>
-<td headers="YoY change" class="gt_row gt_right">399,099</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">390,516</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">8,583</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+8.1%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.0%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5241278</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42076772</td>
+<td headers="YoY-change" class="gt_row gt_right">399,099</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">390,516</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">8,583</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+8.1%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.0%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2021-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,400,798</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5402702</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41998096</td>
-<td headers="YoY change" class="gt_row gt_right">82,748</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">161,424</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">−78,676</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+3.1%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">−0.2%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5402702</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41998096</td>
+<td headers="YoY-change" class="gt_row gt_right">82,748</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">161,424</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">−78,676</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+3.1%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">−0.2%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2022-01-01</td>
 <td headers="Total" class="gt_row gt_right">47,486,727</td>
-<td headers="Foreign nationals" class="gt_row gt_right">5509046</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41977681</td>
-<td headers="YoY change" class="gt_row gt_right">85,929</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">106,344</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">−20,415</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+2.0%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">−0.0%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">5509046</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41977681</td>
+<td headers="YoY-change" class="gt_row gt_right">85,929</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">106,344</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">−20,415</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+2.0%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">−0.0%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2023-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,085,361</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6089620</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">41995741</td>
-<td headers="YoY change" class="gt_row gt_right">598,634</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">580,574</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">18,060</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+10.5%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.0%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6089620</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">41995741</td>
+<td headers="YoY-change" class="gt_row gt_right">598,634</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">580,574</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">18,060</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+10.5%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.0%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2024-01-01</td>
 <td headers="Total" class="gt_row gt_right">48,619,695</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6502282</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42117413</td>
-<td headers="YoY change" class="gt_row gt_right">534,334</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">412,662</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">121,672</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+6.8%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.3%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6502282</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42117413</td>
+<td headers="YoY-change" class="gt_row gt_right">534,334</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">412,662</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">121,672</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+6.8%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.3%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2025-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,128,297</td>
-<td headers="Foreign nationals" class="gt_row gt_right">6911971</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42216326</td>
-<td headers="YoY change" class="gt_row gt_right">508,602</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">409,689</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">98,913</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+6.3%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.2%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">6911971</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42216326</td>
+<td headers="YoY-change" class="gt_row gt_right">508,602</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">409,689</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">98,913</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+6.3%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.2%</td></tr>
     <tr><td headers="date" class="gt_row gt_right">2026-01-01</td>
 <td headers="Total" class="gt_row gt_right">49,596,376</td>
-<td headers="Foreign nationals" class="gt_row gt_right">7256796</td>
-<td headers="Spanish nationalts" class="gt_row gt_right">42339580</td>
-<td headers="YoY change" class="gt_row gt_right">468,079</td>
-<td headers="Foreign nationals YoY change" class="gt_row gt_right">344,825</td>
-<td headers="Spanish nationals YoY change" class="gt_row gt_right">123,254</td>
-<td headers="Foreign nationals YoY percentage change" class="gt_row gt_right">+5.0%</td>
-<td headers="Spanish nationals YoY percentage change" class="gt_row gt_right">+0.3%</td></tr>
+<td headers="Foreign-nationals" class="gt_row gt_right">7256796</td>
+<td headers="Spanish-nationalts" class="gt_row gt_right">42339580</td>
+<td headers="YoY-change" class="gt_row gt_right">468,079</td>
+<td headers="Foreign-nationals-YoY-change" class="gt_row gt_right">344,825</td>
+<td headers="Spanish-nationals-YoY-change" class="gt_row gt_right">123,254</td>
+<td headers="Foreign-nationals-YoY-percentage-change" class="gt_row gt_right">+5.0%</td>
+<td headers="Spanish-nationals-YoY-percentage-change" class="gt_row gt_right">+0.3%</td></tr>
   </tbody>
   &#10;</table>
 </div>
