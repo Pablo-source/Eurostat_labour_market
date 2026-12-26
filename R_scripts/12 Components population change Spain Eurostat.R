@@ -5,7 +5,7 @@
 renv::restore()
 
 # 1. Load required libraries
-pacman::p_load(readxl, here, dplyr, janitor, lubridate, ggplot2, scales, stats,paletteer)
+pacman::p_load(readxl, here, dplyr, janitor, lubridate, ggplot2, scales, stats,paletteer,purrr)
 
 # 2. Check Eurostat input file contents
 
@@ -45,7 +45,23 @@ read_excel(
   range = "A6:D6",col_names = FALSE
   )
 
+# 2.3 Create a table to decide which tab to obtain using {purr}
+# Functions: set_names() : Creates a named vector each item named after itself
+# we have loaded purrr using pacman (similar to library(purrr))
+tab_names <- excel_sheets(file_path)
+file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
 
+combined_df <- tab_names |> 
+  set_names() |> 
+  map(~ read_excel(path = my_file_path, sheet = .x, range = "A6:D6", col_names = FALSE) 
+)
 
-# 2.2 Read in 
+names(combined_df)
 
+# 2.3.1 Finally I can present all indicators into a single table
+# combined_df |>: Takes your existing named list of data frames (created by map()) and passes it forward using R's native pipe operator (|>).
+# list_rbind(): A purrr function that takes every individual table inside that list and glues them together row-by-row (vertically) into one unified tibble/data frame.
+# names_to = "source_sheet": Creates a new column named source_sheet and fills it with the name of the list element (the Excel tab name from set_names()) for each respective row.
+
+combined_df_table <- combined_df |> 
+  list_rbind(names_to = "source_sheet")
