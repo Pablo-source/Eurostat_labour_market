@@ -68,7 +68,7 @@ combined_df_table <- combined_df |>
 # Putting together all the required code using {purrr}
 # NOW I CAN OBTAIN AT A GLANCE WITCH TAB INCLUDES THE INDICATOR I AM INTERESTED IN IMPORTING 
 combined_df_metrics <- tab_names |> 
-  set_names() |> 
+  set_names() |>  # Running tab_names %>% set_names() creates a named vector where each item is named after itself:
   map(~ read_excel(path = my_file_path, sheet = .x, range = "A6:D6", col_names = FALSE) 
   ) |> 
   list_rbind(names_to = "source_sheet")
