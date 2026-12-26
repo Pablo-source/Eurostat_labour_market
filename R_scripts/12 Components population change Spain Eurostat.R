@@ -24,7 +24,27 @@ file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
 tab_names <- excel_sheets(file_path)
 print(tab_names)
 
+# 2.1.1 Actually this file from Eurostat provide just generic tab names 
+[1] "Summary"   "Structure" "Sheet 1"   "Flags 1"   "Sheet 2"   "Flags 2"   "Sheet 3"   "Flags 3"  
+[9] "Sheet 4"   "Flags 4"   "Sheet 5"   "Flags 5"
+
+# I will have to check each of them to see which one I am interested in
+data_dir <- here("data_demography")
+names(read_excel(file.path(data_dir,"EUROSTAT_demo_gind_custom_1960_2025.xlsx",sheet = "Sheet 1")))
+
+
+# 2.2 Now I know which specific tab I want to import
+data_dir <- here("data_demography")
+
+# I need to check which indicator I want to import, so I better read range="A6:D6" to obtain the INDICATOR NAME
+# on each tab.
+read_excel(
+  file.path(data_dir,"EUROSTAT_demo_gind_custom_1960_2025.xlsx"),
+  sheet = "Sheet 1",
+  range = "A6:D6",col_names = FALSE
+  )
+
+
+
 # 2.2 Read in 
 
-data_dir <- here("data_demography")
-names(read_excel(file.path(data_dir,"EUROSTAT_demo_gind_custom_1960_2025.xlsx",sheet = "sheet01")))
