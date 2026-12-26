@@ -7,6 +7,21 @@ renv::restore()
 # 1. Load required libraries
 pacman::p_load(readxl, here, dplyr, janitor, lubridate, ggplot2, scales, stats,paletteer)
 
-# 2. Check Eurosta input file contents
+# 2. Check Eurostat input file contents
+
+# 2.1 Get tab_names from Excel file
+here() # Where the project starts using here() library
+
+dir.exists("/home/pablo-nostromo/Documents/popos_pablo/R_github/Eurostat_labour_market/data_demography") # Check if folder exists - TRUE (it does)
+list.files("/home/pablo-nostromo/Documents/popos_pablo/R_github/Eurostat_labour_market/data_demography") # List files
+
+
+file_path <- here("/home/pablo-nostromo/Documents/popos_pablo/R_github/Eurostat_labour_market/data_demography/EUROSTAT_demo_gind_custom_1960_2025.xlsx")
+# Display tab names
+tab_names <- excel_sheets(file_path)
+
+
+# 2.2 Read in 
+
 data_dir <- here("data_demography")
 names(read_excel(file.path(data_dir,"EUROSTAT_demo_gind_custom_1960_2025.xlsx",sheet = "sheet01")))
