@@ -16,6 +16,9 @@ here::here() # Where the project starts using here() library
 dir.exists("/home/pablo-nostromo/Documents/popos_pablo/R_github/Eurostat_labour_market/data_demography") # Check if folder exists - TRUE (it does)
 list.files("/home/pablo-nostromo/Documents/popos_pablo/R_github/Eurostat_labour_market/data_demography") # List files
 
+dir.exists(here("data_demography"))
+list.files(here("data_demography"))
+
 # Display tab names
 file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
 tab_names <- excel_sheets(file_path)
