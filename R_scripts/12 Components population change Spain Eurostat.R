@@ -49,13 +49,12 @@ read_excel(
 # Functions: set_names() : Creates a named vector each item named after itself
 # we have loaded purrr using pacman (similar to library(purrr))
 tab_names <- excel_sheets(file_path)
-file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
+my_file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
 
 combined_df <- tab_names |> 
   set_names() |> 
   map(~ read_excel(path = my_file_path, sheet = .x, range = "A6:D6", col_names = FALSE) 
 )
-
 names(combined_df)
 
 # 2.3.1 Finally I can present all indicators into a single table
@@ -65,3 +64,17 @@ names(combined_df)
 
 combined_df_table <- combined_df |> 
   list_rbind(names_to = "source_sheet")
+
+# Putting together all the required code using {purrr}
+# NOW I CAN OBTAIN AT A GLANCE WITCH TAB INCLUDES THE INDICATOR I AM INTERESTED IN IMPORTING 
+combined_df_metrics <- tab_names |> 
+  set_names() |> 
+  map(~ read_excel(path = my_file_path, sheet = .x, range = "A6:D6", col_names = FALSE) 
+  ) |> 
+  list_rbind(names_to = "source_sheet")
+
+# Table mapping each tab to the indicator
+combined_df_metrics[1:4]
+# Then I can choose which indicator I need to import into Excel combined_df_metrics[4]
+combined_df_metrics[4]
+
