@@ -76,14 +76,22 @@ combined_df_metrics <- tab_names |>
 # Getting the specific indicator on each tab from column 4 of combined_df_metrics dataframe
 combined_df_metrics[4]
 
-# 2.4.1 Extract Net migration data from tab called "Net migration plus statistical adjustment"
+# 2.4.1 Extract relevant indicators
+
+# Net migration data from tab called "Net migration plus statistical adjustment"
 target_sheets_NET_MIGRATION <- combined_df_metrics |> 
   filter(...3 == "Net migration plus statistical adjustment") |> 
   pull(source_sheet) # I extract from source_sheet metric just the column where metric equals to "Net migration plus statistical adjustment"
 
+# Natural change of population data data from tab called "Natural change of population "
+target_sheets_NATURAL_CHANGE <- combined_df_metrics |> 
+  filter(...3 == "Natural change of population") |> 
+  pull(source_sheet) 
+
 
 # 3. Read the full data from only the matching tabs
-final_data <- target_sheets |> 
+# 3.1 Net migration - indicator
+final_data_NET_MIGRATION <- target_sheets_NET_MIGRATION |> 
   set_names() |> 
   map(~ read_excel(
     path = my_file_path, 
@@ -91,3 +99,14 @@ final_data <- target_sheets |>
   )) |> 
   list_rbind(names_to = "source_sheet")
 
+# 3.2 Natural change of population - indicator
+final_data_NATURAL_CHANGE <- target_sheets_NATURAL_CHANGE |> 
+  set_names() |> 
+  map(~ read_excel(
+    path = my_file_path, 
+    sheet = .x
+  )) |> 
+  list_rbind(names_to = "source_sheet")
+
+
+# Then I only need to cleanse previous two datasets and wrap all previous steps into a function
