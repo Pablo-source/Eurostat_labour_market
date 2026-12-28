@@ -30,8 +30,6 @@ print(tab_names)
 
 # I will have to check each of them to see which one I am interested in
 data_dir <- here("data_demography")
-names(read_excel(file.path(data_dir,"EUROSTAT_demo_gind_custom_1960_2025.xlsx",sheet = "Sheet 1")))
-
 
 # 2.2 Now I know which specific tab I want to import
 # I need to check which indicator I want to import, so I better read range="A6:D6" to obtain the INDICATOR NAME
@@ -46,7 +44,7 @@ read_excel(
   )
 
 # 2.3 Create a table to decide which tab to obtain using {purr}
-# Functions: set_names() : Creates a named vector each item named after itself
+#  {purr} Functions: set_names() : Creates a named vector each item named after itself
 # we have loaded purrr using pacman (similar to library(purrr))
 tab_names <- excel_sheets(file_path)
 my_file_path <- here("data_demography","EUROSTAT_demo_gind_custom_1960_2025.xlsx")
@@ -73,8 +71,23 @@ combined_df_metrics <- tab_names |>
   ) |> 
   list_rbind(names_to = "source_sheet")
 
-# Table mapping each tab to the indicator
-combined_df_metrics[1:4]
-# Then I can choose which indicator I need to import into Excel combined_df_metrics[4]
+
+# 2.4 Extract the sheet names that correspond to the indicators I want to plot
+# Getting the specific indicator on each tab from column 4 of combined_df_metrics dataframe
 combined_df_metrics[4]
+
+# 2.4.1 Extract Net migration data from tab called "Net migration plus statistical adjustment"
+target_sheets_NET_MIGRATION <- combined_df_metrics |> 
+  filter(...3 == "Net migration plus statistical adjustment") |> 
+  pull(source_sheet) # I extract from source_sheet metric just the column where metric equals to "Net migration plus statistical adjustment"
+
+
+# 3. Read the full data from only the matching tabs
+final_data <- target_sheets |> 
+  set_names() |> 
+  map(~ read_excel(
+    path = my_file_path, 
+    sheet = .x
+  )) |> 
+  list_rbind(names_to = "source_sheet")
 
